@@ -1,0 +1,29 @@
+body {
+    background-color: #ffd6e7;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #ff1493;
+}
+
+button {
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+#sim {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#nao {
+    background-color: #ff4d4d;
+    color: white;
+}
